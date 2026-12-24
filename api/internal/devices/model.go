@@ -22,7 +22,7 @@ type Device struct {
 type Severity string
 
 const (
-	SeverityInf     Severity = "info"
+	SeverityInfo    Severity = "info"
 	SeverityWarning Severity = "warning"
 	SeverityError   Severity = "error"
 )
